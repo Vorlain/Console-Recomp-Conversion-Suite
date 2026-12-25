@@ -6,3 +6,6 @@ Works alongside **Console Auto-Toolkits** to scaffold native PC render targets.
 
 > **IMPORTANT DEVELOPER NOTICE:**
 > Automated conversion kits handle executable/asset ingestion and graphics API scaffolding only. **Developers will have to rebuild game stages manually.**
+
+## Support
+[![PayPal](https://shields.io)](https://paypal.me/DurstTerr)
